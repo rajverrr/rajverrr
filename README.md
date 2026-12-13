@@ -4,12 +4,6 @@
 
 <br/>
 
-<div align="center">
-  <a href="https://github.com/pulls?q=is%3Apr+author%3Arajverrr+is%3Amerged">
-    <img src="https://img.shields.io/badge/Merged%20PRs-25-00F0FF?style=flat-square&logo=github" alt="Merged PRs: 25" />
-  </a>
-</div>
-
 <h1 align="center">Hi 👋, I'm Rajveer Singh</h1>
 
 <div align="center">
