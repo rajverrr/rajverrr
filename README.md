@@ -44,10 +44,6 @@
   <img height="165" src="https://streak-stats.demolab.com?user=rajverrr&theme=radical&hide_border=true" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rajverrr&theme=radical&hide_border=true&area=true" alt="GitHub Activity Wave" />
-</p>
-
 ---
 
 ### 🛠️ Tech Stack & Tools
