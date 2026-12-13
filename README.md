@@ -5,11 +5,8 @@
 <br/>
 
 <div align="center">
-  <a href="https://github.com/rajverrr">
-    <img src="https://komarev.com/ghpvc/?username=rajverrr&label=Profile%20Views&color=ff3aa4&style=flat-square" alt="Profile Views" />
-  </a>
   <a href="https://github.com/pulls?q=is%3Apr+author%3Arajverrr+is%3Amerged">
-    <img src="https://img.shields.io/badge/Merged%20PRs-24-00F0FF?style=flat-square&logo=github" alt="Merged PRs: 24" />
+    <img src="https://img.shields.io/badge/Merged%20PRs-25-00F0FF?style=flat-square&logo=github" alt="Merged PRs: 25" />
   </a>
 </div>
 
@@ -23,7 +20,7 @@
 
 ### 👨‍💻 About Me
 
-- 🔭 Currently actively contributing to **[Floe](https://github.com/jannskiee/floe)**, **[Open Food Facts](https://github.com/openfoodfacts)**, and **[OWASP](https://github.com/OWASP)** (**24 merged PRs** across open-source ecosystems).
+- 🔭 Currently actively contributing to **[Floe](https://github.com/jannskiee/floe)**, **[Open Food Facts](https://github.com/openfoodfacts)**, and **[OWASP](https://github.com/OWASP)** (**25 merged PRs** across open-source ecosystems).
 - 💻 Building performant full-stack applications with **Node.js, Express, PostgreSQL, React, Next.js, and WebSockets/WebRTC**.
 - 🛠️ Interested in real-time media synchronization, distributed architectures, and developer tooling.
 - ⚡ Fun fact: I love finding subtle edge-case bugs and submitting clean, surgical PRs that maintainers appreciate.
@@ -35,7 +32,7 @@
 <p align="center">
   <img height="180" src="https://media.giphy.com/media/11SIBu3s72Co8w/giphy.gif" alt="Joey - How You Doin?" />
   &nbsp;&nbsp;
-  <img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=rajverrr&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true&show=prs_merged&cache_seconds=1800&v=24" alt="GitHub Stats" />
+  <img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=rajverrr&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true&show=prs_merged&cache_seconds=1800&v=25" alt="GitHub Stats" />
 </p>
 
 <p align="center">
@@ -93,12 +90,12 @@
 
 ---
 
-### 🌐 Open Source Contributions (24 Merged PRs)
+### 🌐 Open Source Contributions (25 Merged PRs)
 
 - **[OWASP Nest (`OWASP/Nest`)](https://github.com/OWASP/Nest)** — 1 merged PR:
   - Restricted mentee details and module issue GraphQL queries on unpublished mentorship programs via `Program.is_accessible_by` (`#6068`).
-- **[OWASP Hunting (`OWASP/OWASP-Hunting`)](https://github.com/OWASP/OWASP-Hunting)** — 15 merged PRs (`#152`, `#151`, `#150`, `#131`, `#130`, `#129`, `#123`, `#122`, `#121`, `#114`, `#113`, `#112`, `#110`, `#109`, `#97`):
-  - Next.js security upgrade, Markdown table rendering & heading extraction, URL `?q=` search query sync, copyable heading anchor links, print media styles, tablet sidebar collapse, system theme preference, search acronym alias accuracy, keyboard/accessibility improvements, and workflow/docs fixes.
+- **[OWASP Hunting (`OWASP/OWASP-Hunting`)](https://github.com/OWASP/OWASP-Hunting)** — 16 merged PRs (`#345`, `#152`, `#151`, `#150`, `#131`, `#130`, `#129`, `#123`, `#122`, `#121`, `#114`, `#113`, `#112`, `#110`, `#109`, `#97`):
+  - Next.js security upgrade, XS-Leaks remediation guide, Markdown table rendering & heading extraction, URL `?q=` search query sync, copyable heading anchor links, print media styles, tablet sidebar collapse, system theme preference, search acronym alias accuracy, keyboard/accessibility improvements, and workflow/docs fixes.
 - **[Floe (`jannskiee/floe`)](https://github.com/jannskiee/floe)** — 3 merged PRs:
   - Moved focus to `Cancel` when the share panel hides on join (`#1035`).
   - Restored focus to the `Show in folder` control after closing the renamed-files dialog (`#1016`).
